@@ -50,7 +50,7 @@ const Footer = () => {
                 </div>
                 
                 <div className="footer-bottom">
-                    <p>&copy; 2023 IELTS Pro. All rights reserved.</p>
+                    <p>&copy; 2023 IELTS Pro. All rights reserved || MAIBU.</p>
                 </div>
             </div>
         </footer>
